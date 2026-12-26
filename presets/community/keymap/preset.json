@@ -1,0 +1,19 @@
+{
+  "schema": 2,
+  "id": "keymap",
+  "name": "keymap Layer Strip",
+  "tagline": "Your keymap preview per active layer.",
+  "description": "Displays active layer keymap.",
+  "displays": {
+    "sharp_mip_68x160": {
+      "entry": "sharp_mip/preset.c",
+      "boards": [
+        "corne_choc_pro_bt"
+      ]
+    }
+  },
+  "author": {
+    "name": "am-zed",
+    "github": "https://github.com/am-zed/mip-display-presets"
+  }
+}
